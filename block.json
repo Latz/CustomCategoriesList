@@ -1,0 +1,57 @@
+{
+	"apiVersion": 3,
+	"name": "custom-categories-list/categories-list",
+	"title": "Custom Categories List",
+	"category": "widgets",
+	"keywords": ["categories", "list", "widgets"],
+	"description": "Display a list of categories in your widget areas",
+	"textdomain": "custom-categories-list",
+	"icon": "category",
+	"attributes": {
+		"heading": {
+			"type": "string",
+			"default": ""
+		},
+		"selectedCategories": {
+			"type": "array",
+			"default": []
+		},
+		"showCount": {
+			"type": "boolean",
+			"default": false
+		},
+		"listStyle": {
+			"type": "string",
+			"default": "ul",
+			"enum": ["ul", "ol"]
+		},
+		"sortOrder": {
+			"type": "string",
+			"default": "none",
+			"enum": ["none", "alpha-asc", "alpha-desc", "count-desc", "count-asc"]
+		},
+		"excludeEmpty": {
+			"type": "boolean",
+			"default": false
+		},
+		"showSubcategories": {
+			"type": "boolean",
+			"default": false
+		},
+		"headingLevel": {
+			"type": "number",
+			"default": 3
+		}
+	},
+	"render": "file:./render.php",
+	"editorScript": "file:./build/index.js",
+	"editorStyle": "file:./build/editor.css",
+	"style": "file:./style.css",
+	"supports": {
+		"customizer": true,
+		"html": false,
+		"lock": false,
+		"inserter": true,
+		"reusable": false
+	}
+}

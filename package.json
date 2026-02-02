@@ -1,0 +1,31 @@
+{
+  "name": "custom-categories-list",
+  "version": "1.0.0",
+  "description": "A modern WordPress block for displaying categories in widget areas",
+  "scripts": {
+    "start": "@wordpress/scripts start",
+    "build": "@wordpress/scripts build",
+    "test": "vitest",
+    "test:watch": "vitest --watch",
+    "test:coverage": "vitest --coverage",
+    "test:e2e": "cypress run",
+    "test:e2e:open": "cypress open",
+    "lint:css": "stylelint \"**/*.{css,scss}\"",
+    "lint:css:fix": "stylelint \"**/*.{css,scss}\" --fix",
+    "i18n:make-pot": "wp i18n make-pot . languages/custom-categories-list.pot --domain=custom-categories-list --exclude=node_modules,vendor,dist,build,cypress,php-tests,tests"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.1.0",
+    "@vitejs/plugin-react": "^5.1.2",
+    "@vitest/ui": "^1.0.0",
+    "@wordpress/icons": "^11.6.0",
+    "@wordpress/scripts": "^27.0.0",
+    "cypress": "^13.6.0",
+    "jsdom": "^23.0.0",
+    "stylelint": "^17.1.0",
+    "stylelint-config-standard": "^40.0.0",
+    "stylelint-config-standard-scss": "^17.0.0",
+    "vitest": "^1.0.0"
+  }
+}

@@ -1,0 +1,41 @@
+.wp-block-custom-categories-list-categories-list {
+	list-style: none;
+	padding: 16px;
+	margin: 0;
+	background: #f9f9f9;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+
+	h3 {
+		margin: 0 0 12px;
+		font-size: 14px;
+		font-weight: 600;
+		color: #333;
+	}
+
+	li {
+		padding: 6px 0;
+		color: #333;
+
+		a {
+			color: #0073aa;
+			text-decoration: none;
+
+			&:hover {
+				text-decoration: underline;
+			}
+		}
+
+		.category-count {
+			color: #999;
+			font-size: 0.9em;
+			margin-left: 4px;
+		}
+	}
+
+	p {
+		margin: 0;
+		color: #999;
+		font-size: 13px;
+	}
+}

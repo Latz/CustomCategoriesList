@@ -1,0 +1,174 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Uncategorized",
+      "slug": "uncategorized",
+      "count": 5
+    },
+    {
+      "id": 2,
+      "name": "Technology",
+      "slug": "technology",
+      "count": 12,
+      "parent": 0
+    },
+    {
+      "id": 3,
+      "name": "Business",
+      "slug": "business",
+      "count": 8,
+      "parent": 0
+    },
+    {
+      "id": 4,
+      "name": "Lifestyle",
+      "slug": "lifestyle",
+      "count": 3,
+      "parent": 0
+    },
+    {
+      "id": 5,
+      "name": "JavaScript",
+      "slug": "javascript",
+      "count": 6,
+      "parent": 2
+    },
+    {
+      "id": 6,
+      "name": "Python",
+      "slug": "python",
+      "count": 4,
+      "parent": 2
+    },
+    {
+      "id": 7,
+      "name": "PHP",
+      "slug": "php",
+      "count": 0,
+      "parent": 2
+    },
+    {
+      "id": 8,
+      "name": "Marketing",
+      "slug": "marketing",
+      "count": 5,
+      "parent": 3
+    },
+    {
+      "id": 9,
+      "name": "Finance",
+      "slug": "finance",
+      "count": 2,
+      "parent": 3
+    }
+  ],
+  "widgetConfigs": {
+    "minimal": {
+      "selectedCategories": [1],
+      "heading": "",
+      "showCount": false,
+      "listStyle": "ul",
+      "sortOrder": "none",
+      "excludeEmpty": false,
+      "showSubcategories": false
+    },
+    "withHeading": {
+      "selectedCategories": [1],
+      "heading": "Categories",
+      "showCount": false,
+      "listStyle": "ul",
+      "sortOrder": "none",
+      "excludeEmpty": false,
+      "showSubcategories": false
+    },
+    "withPostCounts": {
+      "selectedCategories": [1, 2, 3],
+      "heading": "Browse by Category",
+      "showCount": true,
+      "listStyle": "ul",
+      "sortOrder": "none",
+      "excludeEmpty": false,
+      "showSubcategories": false
+    },
+    "excludeEmpty": {
+      "selectedCategories": [2],
+      "heading": "Main Topics",
+      "showCount": true,
+      "listStyle": "ul",
+      "sortOrder": "none",
+      "excludeEmpty": true,
+      "showSubcategories": false
+    },
+    "withSubcategories": {
+      "selectedCategories": [2, 3],
+      "heading": "All Categories",
+      "showCount": false,
+      "listStyle": "ul",
+      "sortOrder": "none",
+      "excludeEmpty": false,
+      "showSubcategories": true
+    },
+    "sortedAlpha": {
+      "selectedCategories": [1, 2, 3, 4],
+      "heading": "Categories (A→Z)",
+      "showCount": false,
+      "listStyle": "ul",
+      "sortOrder": "alpha-asc",
+      "excludeEmpty": false,
+      "showSubcategories": false
+    },
+    "sortedByCount": {
+      "selectedCategories": [2, 3],
+      "heading": "Popular Categories",
+      "showCount": true,
+      "listStyle": "ul",
+      "sortOrder": "count-desc",
+      "excludeEmpty": false,
+      "showSubcategories": true
+    },
+    "full": {
+      "selectedCategories": [1, 2, 3, 4],
+      "heading": "All Categories",
+      "showCount": true,
+      "listStyle": "ol",
+      "sortOrder": "alpha-asc",
+      "excludeEmpty": true,
+      "showSubcategories": true
+    }
+  },
+  "testScenarios": [
+    {
+      "name": "Empty Site (No categories)",
+      "description": "Widget should show nothing or message when no categories exist"
+    },
+    {
+      "name": "Single Category",
+      "description": "Widget renders one category correctly"
+    },
+    {
+      "name": "Multiple Categories No Subcategories",
+      "description": "Widget shows flat list of multiple categories"
+    },
+    {
+      "name": "With Subcategories",
+      "description": "Widget shows nested subcategories indented properly"
+    },
+    {
+      "name": "Deep Nesting (5+ levels)",
+      "description": "Widget stops rendering after 5 levels to prevent infinite loops"
+    },
+    {
+      "name": "All Features Combined",
+      "description": "Widget works correctly with all features enabled simultaneously"
+    },
+    {
+      "name": "Exclude Empty + Subcategories",
+      "description": "Empty subcategories are hidden when filter is enabled"
+    },
+    {
+      "name": "Sort by Count + Post Count Display",
+      "description": "Categories sorted by post count, and counts displayed correctly"
+    }
+  ]
+}
